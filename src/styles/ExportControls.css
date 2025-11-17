@@ -1,0 +1,125 @@
+.export-controls {
+  background: #f8f9fa;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #e9ecef;
+}
+
+.export-controls h3 {
+  margin: 0 0 16px 0;
+  font-size: 16px;
+  color: #2c3e50;
+  font-weight: 600;
+}
+
+.export-group {
+  margin-bottom: 12px;
+}
+
+.export-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #495057;
+}
+
+.export-group select,
+.export-group input[type='range'] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #dee2e6;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+.export-group select:focus,
+.export-group input[type='range']:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.export-btn {
+  width: 100%;
+  padding: 12px 16px;
+  margin-top: 12px;
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 6px rgba(245, 87, 108, 0.4);
+}
+
+.export-btn:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(245, 87, 108, 0.6);
+}
+
+.export-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .export-controls {
+    padding: 12px;
+    margin-bottom: 0;
+  }
+
+  .export-controls h3 {
+    font-size: 14px;
+    margin: 0 0 10px 0;
+  }
+
+  .export-group {
+    margin-bottom: 10px;
+  }
+
+  .export-group label {
+    font-size: 12px;
+  }
+
+  .export-btn {
+    padding: 10px 12px;
+    font-size: 13px;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .export-controls {
+    padding: 10px;
+  }
+
+  .export-controls h3 {
+    font-size: 13px;
+    margin: 0 0 8px 0;
+  }
+
+  .export-group {
+    margin-bottom: 8px;
+  }
+
+  .export-group label {
+    font-size: 11px;
+    margin-bottom: 4px;
+  }
+
+  .export-group select,
+  .export-group input[type='range'] {
+    padding: 6px;
+    font-size: 12px;
+  }
+
+  .export-btn {
+    padding: 8px 10px;
+    font-size: 12px;
+    margin-top: 8px;
+  }
+}
